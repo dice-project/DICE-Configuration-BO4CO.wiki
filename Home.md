@@ -12,9 +12,9 @@ The following figure illustrates components of BO4CO:
 # Contact
 
 If you notice a bug, want to request a feature, or have a question or feedback, please send an email to the tool maintainer:
-```
+
 ![Pooyan Jamshidi](https://github.com/pooyanjamshidi), Imperial College London, pooyan.jamshidi@gmail.com
-```
+
 # Licence
 
 The code is published under the [FreeBSD License](https://github.com/dice-project/DICE-Configuration-BO4CO/blob/master/LICENSE.txt).
