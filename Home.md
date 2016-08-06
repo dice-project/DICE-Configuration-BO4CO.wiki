@@ -7,7 +7,7 @@ Bayesian Optimization for Configuration Optimization (BO4CO) is an auto-tuning a
 The following figure illustrates components of BO4CO:
 (i) optimization component, (ii) experimental suite, (iii) and a data broker. 
 
-![BO4CO architecture](https://github.com/dice-project/DICE-Configuration-BO4CO/doc/appendix/figures/bo4co-arch.png)
+![BO4CO architecture](https://github.com/dice-project/DICE-Configuration-BO4CO/raw/master/doc/appendix/figures/bo4co-arch.png)
 
 # Contact
 
