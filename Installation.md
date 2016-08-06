@@ -1,8 +1,8 @@
 This document describes the two installation alternatives that an administrator may need to carry out to
 set up and maintain BO4CO:
 
-* [Automated installation with Chef](# Automated installation with Chef),
-* [Manual installation](# Manual installation),
+* [Automated installation with Chef](#automated-installation-with-chef)
+* [Manual installation](#manual-installation)
 
 
 # Automated installation with Chef
