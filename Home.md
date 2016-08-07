@@ -4,7 +4,7 @@ Bayesian Optimization for Configuration Optimization (BO4CO) is an `extensible a
 
 # Architecture
 The following figure illustrates components of BO4CO:
-(i) `optimization component`, (ii) `experimental suite`, (iii) and a `data broker`. 
+(i) `optimization component`, (ii) `experimental suite`, (iii) and a `data broker`. The architecture of the tool is extensible in the sense that the optimization component can be enhanced with new search and optimization algorithms (currently we implemented a novel method based on `Bayesian Optimization with Gaussian Process prior`, see [references](https://github.com/dice-project/DICE-Configuration-BO4CO/wiki/Links-and-References)). Moreover, the experimental suite can be extended to support different technologies (currently the tool supports `Apache Storm, Hadoop, Cassandra`).
 
 ![BO4CO architecture](https://github.com/dice-project/DICE-Configuration-BO4CO/raw/master/doc/appendix/figures/bo4co-arch.png)
 
