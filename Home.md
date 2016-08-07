@@ -1,6 +1,6 @@
 # Introduction
 
-Bayesian Optimization for Configuration Optimization (BO4CO) is an `extensible` auto-tuning tool for Big Data systems. Big data applications typically are developed with several technologies (e.g., Apache Storm, Hadoop, Spark, Cassandra) each of which has typically dozens of configurable parameters that should be carefully tuned in order to perform optimally. BO4CO helps end users of big data systems such as data scientists or SMEs to automatically tune the system.  
+Bayesian Optimization for Configuration Optimization (BO4CO) is an `extensible auto-tuning tool` for Big Data systems. Big data applications typically are developed with several technologies (e.g., Apache Storm, Hadoop, Spark, Cassandra) each of which has typically dozens of configurable parameters that should be carefully tuned in order to perform optimally. BO4CO helps end users of big data systems such as data scientists or SMEs to automatically tune the system.  
 
 # Architecture
 The following figure illustrates components of BO4CO:
