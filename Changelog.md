@@ -1,3 +1,8 @@
+## 0.2.0
+* Added support for Apache Hadoop
+* Added wiki documentations
+* Added automatic Chef based installer
+
 ## 0.1.1
 * Live demo for the underlying machine learning method.
 * Local configuration for the deployed version.
