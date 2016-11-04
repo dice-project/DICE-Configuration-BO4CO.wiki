@@ -60,7 +60,7 @@ Now we can start the Chef process:
 
 ```bash
 $ sudo chef-client -z \
-    -o recipe[apt::default],recipe[java::default],recipe[dice-h2020::deployment-service-tool],recipe[dice-h2020::conf-optim],recipe[storm-cluster::common] \
+    -o recipe[apt::default],recipe[java::default],recipe[dice-h2020::deployment-service-tool],recipe[dice-h2020::conf-optim],recipe[storm::default] \
     -j configuration-optimization.json
 ```
 
